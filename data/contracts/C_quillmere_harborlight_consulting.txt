@@ -1,0 +1,33 @@
+CONSULTING SERVICES AGREEMENT
+
+This Agreement dated 20 February 2027 is between Harborlight Fictional Consulting Ltd (the "Consultant") and Quillmere Imaginary Health Co. (the "Customer"). Both names are invented for this sample.
+
+1. SCOPE OF WORK
+The Consultant will deliver a process-improvement review of the Customer's scheduling operations, including workshops, a findings report and an implementation roadmap.
+
+2. PAYMENT TERMS
+Fees are GBP 9,500 per month, invoiced at the start of each month. Payment terms are Net 30 from the invoice date. Late payments incur interest of 1.5% per month.
+
+3. TERM AND TERMINATION
+The engagement commences on 1 March 2027 and continues until 28 February 2028 unless ended earlier. Either party may terminate this Agreement for convenience by giving sixty (60) days' prior written notice.
+
+4. CONFIDENTIAL INFORMATION
+The Consultant shall not disclose any confidential information of the Customer to third parties. This obligation shall survive for two (2) years after the end of the engagement.
+
+5. INTELLECTUAL PROPERTY RIGHTS
+All Deliverables shall be owned by the Customer upon full payment of the related fees. The Consultant retains ownership of its pre-existing tools and methodologies and grants the Customer a perpetual licence to use them as embedded in the Deliverables.
+
+6. INDEMNITIES
+Each party shall indemnify the other against losses resulting from its gross negligence or wilful misconduct in performing this Agreement.
+
+7. LIMITATION OF LIABILITY
+The Consultant's aggregate liability under or in connection with this Agreement shall be limited to 100% of the fees paid under this Agreement.
+
+8. GOVERNING LAW AND JURISDICTION
+This Agreement is governed by the laws of Singapore and the parties submit to the courts of Singapore.
+
+9. DATA PROTECTION
+Each party shall comply with applicable data protection legislation when processing personal data in connection with this Agreement.
+
+10. FORCE MAJEURE
+Neither party shall be in breach if performance is prevented by events beyond its reasonable control, such as natural disasters or network outages.

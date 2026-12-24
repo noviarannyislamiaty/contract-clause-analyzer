@@ -1,0 +1,150 @@
+{
+  "classification": {
+    "n_clauses": 50,
+    "errors_hybrid": [
+      {
+        "contract": "E_marigold_kestrel_marketing.pdf",
+        "clause": "1",
+        "heading": "BACKGROUND",
+        "gold": "other",
+        "pred": "ip"
+      }
+    ],
+    "rules": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "tfidf": {
+      "accuracy": 0.9,
+      "macro_f1": 0.9365
+    },
+    "hybrid": {
+      "accuracy": 0.98,
+      "macro_f1": 0.9855
+    }
+  },
+  "extraction_and_flags": {
+    "field_accuracy": 1.0,
+    "fields_correct": 40,
+    "fields_total": 40,
+    "field_errors": [],
+    "flag_tp": 22,
+    "flag_fp": 0,
+    "flag_fn": 0,
+    "flag_precision": 1.0,
+    "flag_recall": 1.0,
+    "flags_per_contract": [
+      {
+        "contract": "A_northwind_bluepeak_saas.txt",
+        "gold": [
+          "R03"
+        ],
+        "pred": [
+          "R03"
+        ]
+      },
+      {
+        "contract": "B_larkspur_copperfield_data.txt",
+        "gold": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R06",
+          "R07",
+          "R08",
+          "R09",
+          "R11",
+          "R12",
+          "R13"
+        ],
+        "pred": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R06",
+          "R07",
+          "R08",
+          "R09",
+          "R11",
+          "R12",
+          "R13"
+        ]
+      },
+      {
+        "contract": "C_quillmere_harborlight_consulting.txt",
+        "gold": [
+          "R10"
+        ],
+        "pred": [
+          "R10"
+        ]
+      },
+      {
+        "contract": "D_fernhollow_tidewater_hosting.txt",
+        "gold": [
+          "R02"
+        ],
+        "pred": [
+          "R02"
+        ]
+      },
+      {
+        "contract": "E_marigold_kestrel_marketing.pdf",
+        "gold": [
+          "R01",
+          "R03",
+          "R05",
+          "R07",
+          "R08",
+          "R09",
+          "R10",
+          "R11"
+        ],
+        "pred": [
+          "R01",
+          "R03",
+          "R05",
+          "R07",
+          "R08",
+          "R09",
+          "R10",
+          "R11"
+        ]
+      }
+    ]
+  },
+  "stress_classification": {
+    "n_clauses": 24,
+    "rules": {
+      "accuracy": 0.4167,
+      "macro_f1": 0.2778
+    },
+    "tfidf": {
+      "accuracy": 0.9167,
+      "macro_f1": 0.9434
+    },
+    "hybrid": {
+      "accuracy": 0.875,
+      "macro_f1": 0.8322
+    },
+    "errors_hybrid": [
+      {
+        "heading": "Money",
+        "gold": "payment_terms",
+        "pred": "other"
+      },
+      {
+        "heading": "Caps",
+        "gold": "liability_cap",
+        "pred": "other"
+      },
+      {
+        "heading": "Responsibility",
+        "gold": "liability_cap",
+        "pred": "other"
+      }
+    ]
+  }
+}

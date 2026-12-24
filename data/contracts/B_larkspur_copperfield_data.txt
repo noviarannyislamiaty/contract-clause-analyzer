@@ -1,0 +1,33 @@
+DATA SERVICES AGREEMENT
+
+This Data Services Agreement is entered into on 1 April 2027 by Copperfield Sample Analytics GmbH (the "Supplier") and Larkspur Demo Logistics LLC (the "Client"). The parties are fictional companies created for a demo dataset.
+
+1. INTERPRETATION
+In this Agreement, headings are for convenience only, the singular includes the plural, and references to clauses are to clauses of this Agreement.
+
+2. SERVICES
+The Supplier shall provide route-optimisation data feeds and monthly analytics dashboards to the Client as described in the statement of work.
+
+3. CHARGES AND INVOICING
+The annual charge is EUR 120,000. The Client shall pay each invoice within fifteen (15) days of receipt. Overdue amounts bear interest at 2% per month from the due date until payment in full.
+
+4. DURATION AND AUTOMATIC EXTENSION
+This Agreement has an initial term of 24 months and automatically renews for further periods of 24 months unless the Client notifies the Supplier in writing at least one hundred and twenty (120) days prior to the expiry of the current period.
+
+5. TERMINATION
+The Supplier may terminate this Agreement at any time on ten (10) days' notice to the Client. The Client may terminate this Agreement only if the Supplier commits a material breach that remains unremedied for sixty (60) days.
+
+6. INDEMNITY
+The Client shall defend, indemnify and hold harmless the Supplier and its affiliates from any losses, claims and expenses arising from the Client's use of the data feeds. The Client's obligations under this clause are not subject to any limitation of liability.
+
+7. LIABILITY
+The Supplier's total liability under this Agreement shall not exceed EUR 5,000. The Client's liability under this Agreement shall be unlimited.
+
+8. OWNERSHIP OF WORK PRODUCT
+All deliverables, reports and any intellectual property created in the course of the Services shall vest solely in the Supplier. The Client hereby assigns to the Supplier all rights in any feedback and in data derived from the Client's shipments.
+
+9. APPLICABLE LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Nevada.
+
+10. MISCELLANEOUS
+No failure to exercise any right operates as a waiver. If any provision is held invalid, the remainder of this Agreement remains in effect.

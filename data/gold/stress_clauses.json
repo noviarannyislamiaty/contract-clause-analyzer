@@ -1,0 +1,29 @@
+{
+  "_note": "Stress set: 24 standalone clauses with unusual or misleading headings, written after the rules were finalised and NOT used to tune them. Labels are hand-written.",
+  "items": [
+    {"heading": "Section Twelve", "text": "This contract and any dispute arising from it shall be governed by the laws of Delaware.", "label": "governing_law"},
+    {"heading": "Miscellaneous", "text": "Each party shall keep secret all non-public business information disclosed to it and shall not reveal it to any third party for three years.", "label": "confidentiality"},
+    {"heading": "Duration", "text": "The term rolls over for another year each anniversary unless a party opts out sixty days ahead.", "label": "auto_renewal"},
+    {"heading": "Ending the Relationship", "text": "The buyer may cancel this contract at any time by giving 30 days notice in writing.", "label": "termination"},
+    {"heading": "Money", "text": "The buyer will settle each bill no later than 20 days after receiving it by wire transfer.", "label": "payment_terms"},
+    {"heading": "Caps", "text": "Neither side's total exposure for claims under this contract will be greater than the amounts paid in the prior year.", "label": "liability_cap"},
+    {"heading": "Protection Against Claims", "text": "The vendor will hold the buyer harmless and indemnify it against any claim that the software infringes a patent.", "label": "indemnity"},
+    {"heading": "Creations", "text": "Copyright and all other rights in the software code written under this contract will belong to the buyer.", "label": "ip"},
+    {"heading": "Notices", "text": "Any notice of termination must be sent to the registered office of the other party.", "label": "other"},
+    {"heading": "Force Majeure", "text": "A party affected by a flood, strike or pandemic may suspend performance and is not liable for the delay.", "label": "other"},
+    {"heading": "Assignment", "text": "The supplier may not transfer this agreement to a third party without written consent.", "label": "other"},
+    {"heading": "Insurance", "text": "The contractor shall maintain public liability insurance of at least USD 1,000,000.", "label": "other"},
+    {"heading": "Exit", "text": "On ninety days' notice either party may end this agreement without cause.", "label": "termination"},
+    {"heading": "Commercial Terms", "text": "Invoices are issued quarterly and are payable within 60 days. Interest of 1% per month applies to late sums.", "label": "payment_terms"},
+    {"heading": "Disputes", "text": "The courts of Singapore shall have exclusive jurisdiction and Singapore law applies.", "label": "governing_law"},
+    {"heading": "Secrecy", "text": "The recipient must not use the discloser's information except to perform the services.", "label": "confidentiality"},
+    {"heading": "Continuation", "text": "After the first term this agreement continues automatically for further twelve month periods.", "label": "auto_renewal"},
+    {"heading": "Responsibility", "text": "In no event will the provider be responsible for more than the fees received in the last six months.", "label": "liability_cap"},
+    {"heading": "Third Party Claims", "text": "The customer shall defend the provider against claims arising from the customer's content.", "label": "indemnity"},
+    {"heading": "Deliverables", "text": "All rights in the reports produced by the consultant transfer to the client upon payment.", "label": "ip"},
+    {"heading": "Audit", "text": "The customer may inspect the provider's records once per year on reasonable notice.", "label": "other"},
+    {"heading": "Severability", "text": "If any provision is unenforceable, the remaining provisions stay in full force and effect.", "label": "other"},
+    {"heading": "Suspension and Cancellation", "text": "The provider may suspend the service if payment is late and may cancel the contract if the breach is not fixed within 14 days.", "label": "termination"},
+    {"heading": "Data", "text": "The provider shall process personal data only on documented instructions from the customer.", "label": "other"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "_note": "Hand-written gold labels for the synthetic demo contracts. Written before running the analyzer; used only for evaluation.",
+  "A_northwind_bluepeak_saas.txt": {
+    "clauses": {"1": "other", "2": "auto_renewal", "3": "payment_terms", "4": "termination", "5": "confidentiality", "6": "ip", "7": "indemnity", "8": "liability_cap", "9": "governing_law", "10": "other", "11": "other"},
+    "fields": {"effective_date": "2027-01-15", "termination_notice_days": 30, "renewal_notice_days": 90, "payment_days": 45, "late_interest_pct_month": 1.0, "liability_cap_months": 12, "governing_law": "England and Wales", "confidentiality_survival_years": 5},
+    "flags": ["R03"]
+  },
+  "B_larkspur_copperfield_data.txt": {
+    "clauses": {"1": "other", "2": "other", "3": "payment_terms", "4": "auto_renewal", "5": "termination", "6": "indemnity", "7": "liability_cap", "8": "ip", "9": "governing_law", "10": "other"},
+    "fields": {"effective_date": "2027-04-01", "termination_notice_days": 10, "renewal_notice_days": 120, "payment_days": 15, "late_interest_pct_month": 2.0, "liability_cap_months": null, "governing_law": "Nevada", "confidentiality_survival_years": null},
+    "flags": ["R01", "R02", "R03", "R04", "R06", "R07", "R08", "R09", "R11", "R12", "R13"]
+  },
+  "C_quillmere_harborlight_consulting.txt": {
+    "clauses": {"1": "other", "2": "payment_terms", "3": "termination", "4": "confidentiality", "5": "ip", "6": "indemnity", "7": "liability_cap", "8": "governing_law", "9": "other", "10": "other"},
+    "fields": {"effective_date": "2027-02-20", "termination_notice_days": 60, "renewal_notice_days": null, "payment_days": 30, "late_interest_pct_month": 1.5, "liability_cap_months": null, "governing_law": "Singapore", "confidentiality_survival_years": 2},
+    "flags": ["R10"]
+  },
+  "D_fernhollow_tidewater_hosting.txt": {
+    "clauses": {"1": "other", "2": "auto_renewal", "3": "payment_terms", "4": "termination", "5": "confidentiality", "6": "ip", "7": "liability_cap", "8": "indemnity", "9": "governing_law", "10": "other"},
+    "fields": {"effective_date": "2027-05-03", "termination_notice_days": 30, "renewal_notice_days": 60, "payment_days": 30, "late_interest_pct_month": 1.25, "liability_cap_months": 12, "governing_law": "New York", "confidentiality_survival_years": 3},
+    "flags": ["R02"]
+  },
+  "E_marigold_kestrel_marketing.pdf": {
+    "clauses": {"1": "other", "2": "payment_terms", "3": "auto_renewal", "4": "termination", "5": "confidentiality", "6": "ip", "7": "indemnity", "8": "governing_law", "9": "other"},
+    "fields": {"effective_date": "2027-06-10", "termination_notice_days": 14, "renewal_notice_days": 90, "payment_days": 7, "late_interest_pct_month": 3.0, "liability_cap_months": null, "governing_law": "New South Wales", "confidentiality_survival_years": 1},
+    "flags": ["R01", "R03", "R05", "R07", "R08", "R09", "R10", "R11"]
+  }
+}

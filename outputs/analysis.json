@@ -1,0 +1,1055 @@
+{
+  "summary": [
+    {
+      "contract": "A_northwind_bluepeak_saas.txt",
+      "clauses": 11,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "risk_score": 2,
+      "risk_rating": "LOW",
+      "governing_law": "England and Wales",
+      "payment_days": 45,
+      "termination_notice_days": 30
+    },
+    {
+      "contract": "B_larkspur_copperfield_data.txt",
+      "clauses": 10,
+      "high": 3,
+      "medium": 6,
+      "low": 2,
+      "risk_score": 23,
+      "risk_rating": "HIGH",
+      "governing_law": "Nevada",
+      "payment_days": 15,
+      "termination_notice_days": 10
+    },
+    {
+      "contract": "C_quillmere_harborlight_consulting.txt",
+      "clauses": 10,
+      "high": 0,
+      "medium": 0,
+      "low": 1,
+      "risk_score": 1,
+      "risk_rating": "LOW",
+      "governing_law": "Singapore",
+      "payment_days": 30,
+      "termination_notice_days": 60
+    },
+    {
+      "contract": "D_fernhollow_tidewater_hosting.txt",
+      "clauses": 10,
+      "high": 0,
+      "medium": 0,
+      "low": 1,
+      "risk_score": 1,
+      "risk_rating": "LOW",
+      "governing_law": "New York",
+      "payment_days": 30,
+      "termination_notice_days": 30
+    },
+    {
+      "contract": "E_marigold_kestrel_marketing.pdf",
+      "clauses": 9,
+      "high": 2,
+      "medium": 4,
+      "low": 2,
+      "risk_score": 16,
+      "risk_rating": "HIGH",
+      "governing_law": "New South Wales",
+      "payment_days": 7,
+      "termination_notice_days": 14
+    }
+  ],
+  "contracts": [
+    {
+      "contract": "A_northwind_bluepeak_saas.txt",
+      "parties": [
+        {
+          "name": "Bluepeak Example Software Inc.",
+          "role": "Provider"
+        },
+        {
+          "name": "Northwind Fictional Ltd",
+          "role": "Customer"
+        }
+      ],
+      "n_clauses": 11,
+      "fields": {
+        "termination_notice_days": 30,
+        "renewal_notice_days": 90,
+        "payment_days": 45,
+        "late_interest_pct_month": 1.0,
+        "liability_cap_months": 12,
+        "governing_law": "England and Wales",
+        "confidentiality_survival_years": 5,
+        "effective_date": "2027-01-15",
+        "amounts": [
+          {
+            "currency": "USD",
+            "amount": 48000.0
+          }
+        ]
+      },
+      "clause_types_found": [
+        "auto_renewal",
+        "confidentiality",
+        "governing_law",
+        "indemnity",
+        "ip",
+        "liability_cap",
+        "payment_terms",
+        "termination"
+      ],
+      "missing_clause_types": [],
+      "clauses": [
+        {
+          "number": "1",
+          "heading": "DEFINITIONS",
+          "clause_type": "other",
+          "confidence": 0.841,
+          "method": "hybrid",
+          "fields": {},
+          "text": "\"Service\" means the hosted analytics platform described in Schedule 1. \"Customer Data\" means all data uploaded by the Customer to the Service. \"Business Day\" means a day other than a Saturday, Sunday or public holiday."
+        },
+        {
+          "number": "2",
+          "heading": "TERM AND RENEWAL",
+          "clause_type": "auto_renewal",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "renewal_notice_days": 90
+          },
+          "text": "This Agreement starts on the Effective Date and continues for an initial term of twelve (12) months. Thereafter it shall automatically renew for successive twelve (12) month periods unless either party gives written notice of non-renewal at least ninety (90) days before the end of the then-current term."
+        },
+        {
+          "number": "3",
+          "heading": "FEES AND PAYMENT",
+          "clause_type": "payment_terms",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "payment_days": 45,
+            "late_interest_pct_month": 1.0,
+            "amounts": [
+              {
+                "currency": "USD",
+                "amount": 48000.0
+              }
+            ]
+          },
+          "text": "The annual subscription fee is USD 48,000, invoiced monthly in arrears. The Customer shall pay each undisputed invoice within forty-five (45) days of the invoice date. Late amounts accrue interest at 1% per month until paid."
+        },
+        {
+          "number": "4",
+          "heading": "TERMINATION",
+          "clause_type": "termination",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "termination_notice_days": 30
+          },
+          "text": "Either party may terminate this Agreement for convenience upon thirty (30) days' written notice to the other party. Either party may terminate immediately if the other party commits a material breach that is not cured within fifteen (15) days of notice of the breach."
+        },
+        {
+          "number": "5",
+          "heading": "CONFIDENTIALITY",
+          "clause_type": "confidentiality",
+          "confidence": 0.833,
+          "method": "rules",
+          "fields": {
+            "confidentiality_survival_years": 5
+          },
+          "text": "Each party shall keep the other party's Confidential Information secret and use it only to perform this Agreement. These obligations survive termination for a period of five (5) years."
+        },
+        {
+          "number": "6",
+          "heading": "INTELLECTUAL PROPERTY",
+          "clause_type": "ip",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "The Provider retains all right, title and interest in the Service and its underlying software. The Customer retains all right, title and interest in the Customer Data and grants the Provider a limited licence to process it solely to provide the Service."
+        },
+        {
+          "number": "7",
+          "heading": "INDEMNIFICATION",
+          "clause_type": "indemnity",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "Each party shall indemnify and hold harmless the other party against third-party claims arising from its breach of this Agreement or its violation of applicable law, subject to the limitation of liability below."
+        },
+        {
+          "number": "8",
+          "heading": "LIMITATION OF LIABILITY",
+          "clause_type": "liability_cap",
+          "confidence": 0.778,
+          "method": "rules",
+          "fields": {
+            "liability_cap_months": 12
+          },
+          "text": "Except for breach of confidentiality, each party's aggregate liability arising out of this Agreement shall not exceed the fees paid by the Customer in the twelve (12) months preceding the event giving rise to the claim. Neither party is liable for indirect or consequential loss."
+        },
+        {
+          "number": "9",
+          "heading": "GOVERNING LAW",
+          "clause_type": "governing_law",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "governing_law": "England and Wales"
+          },
+          "text": "This Agreement is governed by the laws of England and Wales, and the courts of London have exclusive jurisdiction."
+        },
+        {
+          "number": "10",
+          "heading": "NOTICES",
+          "clause_type": "other",
+          "confidence": 0.253,
+          "method": "tfidf",
+          "fields": {},
+          "text": "Notices must be in writing and sent by email to the addresses set out in the order form, with a copy by courier."
+        },
+        {
+          "number": "11",
+          "heading": "ENTIRE AGREEMENT",
+          "clause_type": "other",
+          "confidence": 0.405,
+          "method": "tfidf",
+          "fields": {},
+          "text": "This Agreement constitutes the entire agreement between the parties and supersedes all prior discussions relating to its subject matter."
+        }
+      ],
+      "flags": [
+        {
+          "rule_id": "R03",
+          "severity": "medium",
+          "title": "Long auto-renewal opt-out window",
+          "description": "Auto-renewal requires more than 60 days' notice to opt out.",
+          "clause_type": "auto_renewal",
+          "clause_number": "2",
+          "evidence": "renewal_notice_days = 90"
+        }
+      ],
+      "risk_score": 2,
+      "risk_rating": "LOW"
+    },
+    {
+      "contract": "B_larkspur_copperfield_data.txt",
+      "parties": [
+        {
+          "name": "Copperfield Sample Analytics GmbH",
+          "role": "Supplier"
+        },
+        {
+          "name": "Larkspur Demo Logistics LLC",
+          "role": "Client"
+        }
+      ],
+      "n_clauses": 10,
+      "fields": {
+        "termination_notice_days": 10,
+        "renewal_notice_days": 120,
+        "payment_days": 15,
+        "late_interest_pct_month": 2.0,
+        "liability_cap_months": null,
+        "governing_law": "Nevada",
+        "confidentiality_survival_years": null,
+        "effective_date": "2027-04-01",
+        "amounts": [
+          {
+            "currency": "EUR",
+            "amount": 120000.0
+          },
+          {
+            "currency": "EUR",
+            "amount": 5000.0
+          }
+        ]
+      },
+      "clause_types_found": [
+        "auto_renewal",
+        "governing_law",
+        "indemnity",
+        "ip",
+        "liability_cap",
+        "payment_terms",
+        "termination"
+      ],
+      "missing_clause_types": [
+        "confidentiality"
+      ],
+      "clauses": [
+        {
+          "number": "1",
+          "heading": "INTERPRETATION",
+          "clause_type": "other",
+          "confidence": 0.195,
+          "method": "tfidf",
+          "fields": {},
+          "text": "In this Agreement, headings are for convenience only, the singular includes the plural, and references to clauses are to clauses of this Agreement."
+        },
+        {
+          "number": "2",
+          "heading": "SERVICES",
+          "clause_type": "other",
+          "confidence": 0.839,
+          "method": "hybrid",
+          "fields": {},
+          "text": "The Supplier shall provide route-optimisation data feeds and monthly analytics dashboards to the Client as described in the statement of work."
+        },
+        {
+          "number": "3",
+          "heading": "CHARGES AND INVOICING",
+          "clause_type": "payment_terms",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "payment_days": 15,
+            "late_interest_pct_month": 2.0,
+            "amounts": [
+              {
+                "currency": "EUR",
+                "amount": 120000.0
+              }
+            ]
+          },
+          "text": "The annual charge is EUR 120,000. The Client shall pay each invoice within fifteen (15) days of receipt. Overdue amounts bear interest at 2% per month from the due date until payment in full."
+        },
+        {
+          "number": "4",
+          "heading": "DURATION AND AUTOMATIC EXTENSION",
+          "clause_type": "auto_renewal",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "renewal_notice_days": 120
+          },
+          "text": "This Agreement has an initial term of 24 months and automatically renews for further periods of 24 months unless the Client notifies the Supplier in writing at least one hundred and twenty (120) days prior to the expiry of the current period."
+        },
+        {
+          "number": "5",
+          "heading": "TERMINATION",
+          "clause_type": "termination",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "termination_notice_days": 10
+          },
+          "text": "The Supplier may terminate this Agreement at any time on ten (10) days' notice to the Client. The Client may terminate this Agreement only if the Supplier commits a material breach that remains unremedied for sixty (60) days."
+        },
+        {
+          "number": "6",
+          "heading": "INDEMNITY",
+          "clause_type": "indemnity",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "The Client shall defend, indemnify and hold harmless the Supplier and its affiliates from any losses, claims and expenses arising from the Client's use of the data feeds. The Client's obligations under this clause are not subject to any limitation of liability."
+        },
+        {
+          "number": "7",
+          "heading": "LIABILITY",
+          "clause_type": "liability_cap",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "liability_cap_months": null,
+            "amounts": [
+              {
+                "currency": "EUR",
+                "amount": 5000.0
+              }
+            ]
+          },
+          "text": "The Supplier's total liability under this Agreement shall not exceed EUR 5,000. The Client's liability under this Agreement shall be unlimited."
+        },
+        {
+          "number": "8",
+          "heading": "OWNERSHIP OF WORK PRODUCT",
+          "clause_type": "ip",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "All deliverables, reports and any intellectual property created in the course of the Services shall vest solely in the Supplier. The Client hereby assigns to the Supplier all rights in any feedback and in data derived from the Client's shipments."
+        },
+        {
+          "number": "9",
+          "heading": "APPLICABLE LAW",
+          "clause_type": "governing_law",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "governing_law": "Nevada"
+          },
+          "text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Nevada."
+        },
+        {
+          "number": "10",
+          "heading": "MISCELLANEOUS",
+          "clause_type": "other",
+          "confidence": 0.385,
+          "method": "tfidf",
+          "fields": {},
+          "text": "No failure to exercise any right operates as a waiver. If any provision is held invalid, the remainder of this Agreement remains in effect."
+        }
+      ],
+      "flags": [
+        {
+          "rule_id": "R01",
+          "severity": "medium",
+          "title": "Short termination notice",
+          "description": "Termination notice shorter than 30 days leaves little time to transition.",
+          "clause_type": "termination",
+          "clause_number": "5",
+          "evidence": "termination_notice_days = 10"
+        },
+        {
+          "rule_id": "R02",
+          "severity": "low",
+          "title": "No termination for convenience",
+          "description": "Termination clause has no right to terminate for convenience.",
+          "clause_type": "termination",
+          "clause_number": "5",
+          "evidence": "The Supplier may terminate this Agreement at any time on ten (10) days' notice to the Client. The Client may terminate this Agreement only if the Supplier commi..."
+        },
+        {
+          "rule_id": "R03",
+          "severity": "medium",
+          "title": "Long auto-renewal opt-out window",
+          "description": "Auto-renewal requires more than 60 days' notice to opt out.",
+          "clause_type": "auto_renewal",
+          "clause_number": "4",
+          "evidence": "renewal_notice_days = 120"
+        },
+        {
+          "rule_id": "R04",
+          "severity": "high",
+          "title": "Unlimited liability",
+          "description": "Liability clause makes a party's liability unlimited.",
+          "clause_type": "liability_cap",
+          "clause_number": "7",
+          "evidence": "...under this Agreement shall be unlimited."
+        },
+        {
+          "rule_id": "R06",
+          "severity": "medium",
+          "title": "One-sided indemnity",
+          "description": "Only the customer/client gives an indemnity.",
+          "clause_type": "indemnity",
+          "clause_number": "6",
+          "evidence": "The Client shall defend, indemnify and hold harmless the Supplier and its..."
+        },
+        {
+          "rule_id": "R07",
+          "severity": "medium",
+          "title": "Short payment window",
+          "description": "Invoices payable in fewer than 30 days.",
+          "clause_type": "payment_terms",
+          "clause_number": "3",
+          "evidence": "payment_days = 15"
+        },
+        {
+          "rule_id": "R08",
+          "severity": "medium",
+          "title": "High late-payment interest",
+          "description": "Late interest above 1.5% per month.",
+          "clause_type": "payment_terms",
+          "clause_number": "3",
+          "evidence": "late_interest_pct_month = 2.0"
+        },
+        {
+          "rule_id": "R09",
+          "severity": "low",
+          "title": "Non-preferred governing law",
+          "description": "Governing law is not on the preferred list.",
+          "clause_type": "governing_law",
+          "clause_number": "9",
+          "evidence": "governing_law = Nevada"
+        },
+        {
+          "rule_id": "R11",
+          "severity": "high",
+          "title": "IP vests in the vendor",
+          "description": "Deliverables or customer materials are assigned to / vest in the vendor.",
+          "clause_type": "ip",
+          "clause_number": "8",
+          "evidence": "... course of the Services shall vest solely in the Supplier. The Client hereby assigns to the Supplier all ri..."
+        },
+        {
+          "rule_id": "R12",
+          "severity": "medium",
+          "title": "No confidentiality clause",
+          "description": "Contract has no confidentiality clause.",
+          "clause_type": "confidentiality",
+          "clause_number": null,
+          "evidence": "No 'confidentiality' clause found in the contract."
+        },
+        {
+          "rule_id": "R13",
+          "severity": "high",
+          "title": "Uncapped indemnity",
+          "description": "Indemnity is carved out of the liability cap.",
+          "clause_type": "indemnity",
+          "clause_number": "6",
+          "evidence": "...gations under this clause are not subject to any limitation of liability."
+        }
+      ],
+      "risk_score": 23,
+      "risk_rating": "HIGH"
+    },
+    {
+      "contract": "C_quillmere_harborlight_consulting.txt",
+      "parties": [
+        {
+          "name": "Harborlight Fictional Consulting Ltd",
+          "role": "Consultant"
+        },
+        {
+          "name": "Quillmere Imaginary Health Co.",
+          "role": "Customer"
+        }
+      ],
+      "n_clauses": 10,
+      "fields": {
+        "termination_notice_days": 60,
+        "renewal_notice_days": null,
+        "payment_days": 30,
+        "late_interest_pct_month": 1.5,
+        "liability_cap_months": null,
+        "governing_law": "Singapore",
+        "confidentiality_survival_years": 2,
+        "effective_date": "2027-02-20",
+        "amounts": [
+          {
+            "currency": "GBP",
+            "amount": 9500.0
+          }
+        ]
+      },
+      "clause_types_found": [
+        "confidentiality",
+        "governing_law",
+        "indemnity",
+        "ip",
+        "liability_cap",
+        "payment_terms",
+        "termination"
+      ],
+      "missing_clause_types": [
+        "auto_renewal"
+      ],
+      "clauses": [
+        {
+          "number": "1",
+          "heading": "SCOPE OF WORK",
+          "clause_type": "other",
+          "confidence": 0.858,
+          "method": "hybrid",
+          "fields": {},
+          "text": "The Consultant will deliver a process-improvement review of the Customer's scheduling operations, including workshops, a findings report and an implementation roadmap."
+        },
+        {
+          "number": "2",
+          "heading": "PAYMENT TERMS",
+          "clause_type": "payment_terms",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "payment_days": 30,
+            "late_interest_pct_month": 1.5,
+            "amounts": [
+              {
+                "currency": "GBP",
+                "amount": 9500.0
+              }
+            ]
+          },
+          "text": "Fees are GBP 9,500 per month, invoiced at the start of each month. Payment terms are Net 30 from the invoice date. Late payments incur interest of 1.5% per month."
+        },
+        {
+          "number": "3",
+          "heading": "TERM AND TERMINATION",
+          "clause_type": "termination",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "termination_notice_days": 60,
+            "dates": [
+              "2027-03-01",
+              "2028-02-28"
+            ]
+          },
+          "text": "The engagement commences on 1 March 2027 and continues until 28 February 2028 unless ended earlier. Either party may terminate this Agreement for convenience by giving sixty (60) days' prior written notice."
+        },
+        {
+          "number": "4",
+          "heading": "CONFIDENTIAL INFORMATION",
+          "clause_type": "confidentiality",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "confidentiality_survival_years": 2
+          },
+          "text": "The Consultant shall not disclose any confidential information of the Customer to third parties. This obligation shall survive for two (2) years after the end of the engagement."
+        },
+        {
+          "number": "5",
+          "heading": "INTELLECTUAL PROPERTY RIGHTS",
+          "clause_type": "ip",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "All Deliverables shall be owned by the Customer upon full payment of the related fees. The Consultant retains ownership of its pre-existing tools and methodologies and grants the Customer a perpetual licence to use them as embedded in the Deliverables."
+        },
+        {
+          "number": "6",
+          "heading": "INDEMNITIES",
+          "clause_type": "indemnity",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "Each party shall indemnify the other against losses resulting from its gross negligence or wilful misconduct in performing this Agreement."
+        },
+        {
+          "number": "7",
+          "heading": "LIMITATION OF LIABILITY",
+          "clause_type": "liability_cap",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "liability_cap_months": null
+          },
+          "text": "The Consultant's aggregate liability under or in connection with this Agreement shall be limited to 100% of the fees paid under this Agreement."
+        },
+        {
+          "number": "8",
+          "heading": "GOVERNING LAW AND JURISDICTION",
+          "clause_type": "governing_law",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "governing_law": "Singapore"
+          },
+          "text": "This Agreement is governed by the laws of Singapore and the parties submit to the courts of Singapore."
+        },
+        {
+          "number": "9",
+          "heading": "DATA PROTECTION",
+          "clause_type": "other",
+          "confidence": 0.18,
+          "method": "tfidf",
+          "fields": {},
+          "text": "Each party shall comply with applicable data protection legislation when processing personal data in connection with this Agreement."
+        },
+        {
+          "number": "10",
+          "heading": "FORCE MAJEURE",
+          "clause_type": "other",
+          "confidence": 0.317,
+          "method": "tfidf",
+          "fields": {},
+          "text": "Neither party shall be in breach if performance is prevented by events beyond its reasonable control, such as natural disasters or network outages."
+        }
+      ],
+      "flags": [
+        {
+          "rule_id": "R10",
+          "severity": "low",
+          "title": "Short confidentiality survival",
+          "description": "Confidentiality survives fewer than 3 years.",
+          "clause_type": "confidentiality",
+          "clause_number": "4",
+          "evidence": "confidentiality_survival_years = 2"
+        }
+      ],
+      "risk_score": 1,
+      "risk_rating": "LOW"
+    },
+    {
+      "contract": "D_fernhollow_tidewater_hosting.txt",
+      "parties": [
+        {
+          "name": "Tidewater Mock Hosting Inc.",
+          "role": "Provider"
+        },
+        {
+          "name": "Fernhollow Example Retail Ltd",
+          "role": "Customer"
+        }
+      ],
+      "n_clauses": 10,
+      "fields": {
+        "termination_notice_days": 30,
+        "renewal_notice_days": 60,
+        "payment_days": 30,
+        "late_interest_pct_month": 1.25,
+        "liability_cap_months": 12,
+        "governing_law": "New York",
+        "confidentiality_survival_years": 3,
+        "effective_date": "2027-05-03",
+        "amounts": [
+          {
+            "currency": "USD",
+            "amount": 6250.0
+          }
+        ]
+      },
+      "clause_types_found": [
+        "auto_renewal",
+        "confidentiality",
+        "governing_law",
+        "indemnity",
+        "ip",
+        "liability_cap",
+        "payment_terms",
+        "termination"
+      ],
+      "missing_clause_types": [],
+      "clauses": [
+        {
+          "number": "1",
+          "heading": "DEFINITIONS",
+          "clause_type": "other",
+          "confidence": 0.806,
+          "method": "hybrid",
+          "fields": {},
+          "text": "\"Platform\" means the Provider's managed hosting environment. \"Customer Content\" means websites, files and data hosted by the Customer on the Platform."
+        },
+        {
+          "number": "2",
+          "heading": "SUBSCRIPTION TERM",
+          "clause_type": "auto_renewal",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "renewal_notice_days": 60
+          },
+          "text": "The initial subscription term is thirty-six (36) months. Thereafter this Agreement renews automatically for successive one (1) year terms unless either party provides written notice of non-renewal at least sixty (60) days prior to the end of the current term."
+        },
+        {
+          "number": "3",
+          "heading": "FEES",
+          "clause_type": "payment_terms",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "payment_days": 30,
+            "late_interest_pct_month": 1.25,
+            "amounts": [
+              {
+                "currency": "USD",
+                "amount": 6250.0
+              }
+            ]
+          },
+          "text": "The Customer shall pay a fee of USD 6,250 per month, payable within thirty (30) days of the invoice date. Late payments carry interest at 1.25% per month."
+        },
+        {
+          "number": "4",
+          "heading": "TERMINATION FOR CAUSE",
+          "clause_type": "termination",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "termination_notice_days": 30
+          },
+          "text": "Either party may terminate this Agreement if the other party materially breaches it and fails to cure the breach within thirty (30) days after written notice."
+        },
+        {
+          "number": "5",
+          "heading": "CONFIDENTIALITY",
+          "clause_type": "confidentiality",
+          "confidence": 0.833,
+          "method": "rules",
+          "fields": {
+            "confidentiality_survival_years": 3
+          },
+          "text": "Each party shall protect the Confidential Information of the other with reasonable care. Obligations regarding trade secrets continue for as long as they remain trade secrets; all other obligations continue for three (3) years after termination."
+        },
+        {
+          "number": "6",
+          "heading": "PROPRIETARY RIGHTS",
+          "clause_type": "ip",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "The Provider owns the Platform and all improvements to it. The Customer owns all Customer Content and grants the Provider only the rights needed to host it."
+        },
+        {
+          "number": "7",
+          "heading": "LIMITATION OF LIABILITY",
+          "clause_type": "liability_cap",
+          "confidence": 0.714,
+          "method": "rules",
+          "fields": {
+            "liability_cap_months": 12
+          },
+          "text": "EXCEPT FOR A PARTY'S INDEMNIFICATION OBLIGATIONS, IN NO EVENT SHALL EITHER PARTY'S AGGREGATE LIABILITY EXCEED THE AMOUNTS PAID BY THE CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM."
+        },
+        {
+          "number": "8",
+          "heading": "INDEMNIFICATION",
+          "clause_type": "indemnity",
+          "confidence": 0.714,
+          "method": "rules",
+          "fields": {},
+          "text": "The Provider shall defend the Customer against any third-party claim alleging that the Platform infringes intellectual property rights. The Customer shall indemnify the Provider against claims arising from unlawful Customer Content."
+        },
+        {
+          "number": "9",
+          "heading": "GOVERNING LAW",
+          "clause_type": "governing_law",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "governing_law": "New York"
+          },
+          "text": "This Agreement shall be governed by the laws of the State of New York, without regard to its conflict of laws rules."
+        },
+        {
+          "number": "10",
+          "heading": "ASSIGNMENT",
+          "clause_type": "other",
+          "confidence": 0.29,
+          "method": "tfidf",
+          "fields": {},
+          "text": "Neither party may assign this Agreement without the prior written consent of the other party, except to a successor in a merger."
+        }
+      ],
+      "flags": [
+        {
+          "rule_id": "R02",
+          "severity": "low",
+          "title": "No termination for convenience",
+          "description": "Termination clause has no right to terminate for convenience.",
+          "clause_type": "termination",
+          "clause_number": "4",
+          "evidence": "Either party may terminate this Agreement if the other party materially breaches it and fails to cure the breach within thirty (30) days after written notice."
+        }
+      ],
+      "risk_score": 1,
+      "risk_rating": "LOW"
+    },
+    {
+      "contract": "E_marigold_kestrel_marketing.pdf",
+      "parties": [
+        {
+          "name": "Kestrel Invented Marketing Agency Pty Ltd",
+          "role": "Agency"
+        },
+        {
+          "name": "Marigold Sample Foods Pty Ltd",
+          "role": "Client"
+        }
+      ],
+      "n_clauses": 9,
+      "fields": {
+        "termination_notice_days": 14,
+        "renewal_notice_days": 90,
+        "payment_days": 7,
+        "late_interest_pct_month": 3.0,
+        "liability_cap_months": null,
+        "governing_law": "New South Wales",
+        "confidentiality_survival_years": 1,
+        "effective_date": "2027-06-10",
+        "amounts": [
+          {
+            "currency": "AUD",
+            "amount": 18000.0
+          }
+        ]
+      },
+      "clause_types_found": [
+        "auto_renewal",
+        "confidentiality",
+        "governing_law",
+        "indemnity",
+        "ip",
+        "payment_terms",
+        "termination"
+      ],
+      "missing_clause_types": [
+        "liability_cap"
+      ],
+      "clauses": [
+        {
+          "number": "1",
+          "heading": "BACKGROUND",
+          "clause_type": "ip",
+          "confidence": 0.232,
+          "method": "tfidf",
+          "fields": {},
+          "text": "The Client wishes to engage the Agency to plan and run digital marketing campaigns for its seasonal product lines."
+        },
+        {
+          "number": "2",
+          "heading": "FEES AND EXPENSES",
+          "clause_type": "payment_terms",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "payment_days": 7,
+            "late_interest_pct_month": 3.0,
+            "amounts": [
+              {
+                "currency": "AUD",
+                "amount": 18000.0
+              }
+            ]
+          },
+          "text": "The Client shall pay AUD 18,000 per campaign. Invoices are due within seven (7) days of issue. Any overdue amount attracts interest at 3% per month."
+        },
+        {
+          "number": "3",
+          "heading": "TERM",
+          "clause_type": "auto_renewal",
+          "confidence": 0.8,
+          "method": "rules",
+          "fields": {
+            "renewal_notice_days": 90
+          },
+          "text": "This Agreement shall renew automatically for consecutive periods of six (6) months unless terminated by either party with ninety (90) days notice before the renewal date."
+        },
+        {
+          "number": "4",
+          "heading": "TERMINATION",
+          "clause_type": "termination",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "termination_notice_days": 14
+          },
+          "text": "Either party may terminate this Agreement for convenience upon fourteen (14) days' written notice."
+        },
+        {
+          "number": "5",
+          "heading": "CONFIDENTIALITY",
+          "clause_type": "confidentiality",
+          "confidence": 0.833,
+          "method": "rules",
+          "fields": {
+            "confidentiality_survival_years": 1
+          },
+          "text": "Each party must keep confidential all non-public information received from the other party. This clause survives for one (1) year after termination."
+        },
+        {
+          "number": "6",
+          "heading": "INTELLECTUAL PROPERTY",
+          "clause_type": "ip",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "All campaign materials, including any Client trade marks adapted for the campaigns, shall vest in the Agency, and the Agency may reuse them for other clients."
+        },
+        {
+          "number": "7",
+          "heading": "INDEMNITY",
+          "clause_type": "indemnity",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {},
+          "text": "Each party shall indemnify the other party for losses caused by its breach of this Agreement."
+        },
+        {
+          "number": "8",
+          "heading": "GOVERNING LAW",
+          "clause_type": "governing_law",
+          "confidence": 1.0,
+          "method": "rules",
+          "fields": {
+            "governing_law": "New South Wales"
+          },
+          "text": "This Agreement is governed by the laws of New South Wales, Australia."
+        },
+        {
+          "number": "9",
+          "heading": "GENERAL",
+          "clause_type": "other",
+          "confidence": 0.365,
+          "method": "tfidf",
+          "fields": {},
+          "text": "This Agreement may be signed in counterparts and may only be amended in writing signed by both parties."
+        }
+      ],
+      "flags": [
+        {
+          "rule_id": "R01",
+          "severity": "medium",
+          "title": "Short termination notice",
+          "description": "Termination notice shorter than 30 days leaves little time to transition.",
+          "clause_type": "termination",
+          "clause_number": "4",
+          "evidence": "termination_notice_days = 14"
+        },
+        {
+          "rule_id": "R03",
+          "severity": "medium",
+          "title": "Long auto-renewal opt-out window",
+          "description": "Auto-renewal requires more than 60 days' notice to opt out.",
+          "clause_type": "auto_renewal",
+          "clause_number": "3",
+          "evidence": "renewal_notice_days = 90"
+        },
+        {
+          "rule_id": "R05",
+          "severity": "high",
+          "title": "No limitation of liability clause",
+          "description": "Contract has no liability cap clause.",
+          "clause_type": "liability_cap",
+          "clause_number": null,
+          "evidence": "No 'liability_cap' clause found in the contract."
+        },
+        {
+          "rule_id": "R07",
+          "severity": "medium",
+          "title": "Short payment window",
+          "description": "Invoices payable in fewer than 30 days.",
+          "clause_type": "payment_terms",
+          "clause_number": "2",
+          "evidence": "payment_days = 7"
+        },
+        {
+          "rule_id": "R08",
+          "severity": "medium",
+          "title": "High late-payment interest",
+          "description": "Late interest above 1.5% per month.",
+          "clause_type": "payment_terms",
+          "clause_number": "2",
+          "evidence": "late_interest_pct_month = 3.0"
+        },
+        {
+          "rule_id": "R09",
+          "severity": "low",
+          "title": "Non-preferred governing law",
+          "description": "Governing law is not on the preferred list.",
+          "clause_type": "governing_law",
+          "clause_number": "8",
+          "evidence": "governing_law = New South Wales"
+        },
+        {
+          "rule_id": "R10",
+          "severity": "low",
+          "title": "Short confidentiality survival",
+          "description": "Confidentiality survives fewer than 3 years.",
+          "clause_type": "confidentiality",
+          "clause_number": "5",
+          "evidence": "confidentiality_survival_years = 1"
+        },
+        {
+          "rule_id": "R11",
+          "severity": "high",
+          "title": "IP vests in the vendor",
+          "description": "Deliverables or customer materials are assigned to / vest in the vendor.",
+          "clause_type": "ip",
+          "clause_number": "6",
+          "evidence": "...pted for the campaigns, shall vest in the Agency, and the Agency may reuse them for other clients."
+        }
+      ],
+      "risk_score": 16,
+      "risk_rating": "HIGH"
+    }
+  ]
+}

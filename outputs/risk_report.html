@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Contract Risk Report</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#191919;margin:32px;max-width:1100px}
+h1{font-size:24px} h2{font-size:18px;margin-top:36px;border-bottom:1px solid #e7e7e7;padding-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e7e7e7;vertical-align:top}
+th{color:#666666;font-weight:600} .muted{color:#666666;font-size:12px}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body><h1>Contract Risk Report</h1>
+<p class="muted">Generated offline by contract-clause-analyzer. Synthetic demo contracts with fictional parties. Not legal advice.</p>
+<h2>Portfolio summary</h2><table><tr><th>Contract</th><th class="num">Clauses</th><th class="num">High</th>
+<th class="num">Medium</th><th class="num">Low</th><th class="num">Score</th><th>Rating</th></tr>
+<tr><td>A_northwind_bluepeak_saas.txt</td><td class='num'>11</td><td class='num'>0</td><td class='num'>1</td><td class='num'>0</td><td class='num'>2</td><td><span class='pill' style='background:#0aac23;color:#fff'>LOW</span></td></tr>
+<tr><td>B_larkspur_copperfield_data.txt</td><td class='num'>10</td><td class='num'>3</td><td class='num'>6</td><td class='num'>2</td><td class='num'>23</td><td><span class='pill' style='background:#dc3c3d;color:#fff'>HIGH</span></td></tr>
+<tr><td>C_quillmere_harborlight_consulting.txt</td><td class='num'>10</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>1</td><td><span class='pill' style='background:#0aac23;color:#fff'>LOW</span></td></tr>
+<tr><td>D_fernhollow_tidewater_hosting.txt</td><td class='num'>10</td><td class='num'>0</td><td class='num'>0</td><td class='num'>1</td><td class='num'>1</td><td><span class='pill' style='background:#0aac23;color:#fff'>LOW</span></td></tr>
+<tr><td>E_marigold_kestrel_marketing.pdf</td><td class='num'>9</td><td class='num'>2</td><td class='num'>4</td><td class='num'>2</td><td class='num'>16</td><td><span class='pill' style='background:#dc3c3d;color:#fff'>HIGH</span></td></tr>
+</table>
+<h2>A_northwind_bluepeak_saas.txt &mdash; LOW (score 2)</h2>
+<p>Provider: Bluepeak Example Software Inc.; Customer: Northwind Fictional Ltd</p>
+<table><tr><th>Effective date</th><th>Termination notice (days)</th><th>Renewal opt-out (days)</th><th>Payment (days)</th><th>Late interest (%/month)</th><th>Liability cap (months of fees)</th><th>Governing law</th><th>Confidentiality (years)</th></tr><tr><td>2027-01-15</td><td>30</td><td>90</td><td>45</td><td>1.0</td><td>12</td><td>England and Wales</td><td>5</td></tr></table>
+<table><tr><th>Severity</th><th>Rule</th><th>Clause</th><th>Finding</th><th>Evidence</th></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R03</td><td>2</td><td><b>Long auto-renewal opt-out window</b><br><span class='muted'>Auto-renewal requires more than 60 days&#x27; notice to opt out.</span></td><td class='muted'>renewal_notice_days = 90</td></tr>
+</table>
+<details><summary>Clause map</summary><table><tr><th>#</th><th>Heading</th><th>Type</th><th>Method</th><th class='num'>Conf.</th></tr>
+<tr><td>1</td><td>DEFINITIONS</td><td>other</td><td>hybrid</td><td class='num'>0.84</td></tr>
+<tr><td>2</td><td>TERM AND RENEWAL</td><td>auto_renewal</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>3</td><td>FEES AND PAYMENT</td><td>payment_terms</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>4</td><td>TERMINATION</td><td>termination</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>5</td><td>CONFIDENTIALITY</td><td>confidentiality</td><td>rules</td><td class='num'>0.83</td></tr>
+<tr><td>6</td><td>INTELLECTUAL PROPERTY</td><td>ip</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>7</td><td>INDEMNIFICATION</td><td>indemnity</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>8</td><td>LIMITATION OF LIABILITY</td><td>liability_cap</td><td>rules</td><td class='num'>0.78</td></tr>
+<tr><td>9</td><td>GOVERNING LAW</td><td>governing_law</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>10</td><td>NOTICES</td><td>other</td><td>tfidf</td><td class='num'>0.25</td></tr>
+<tr><td>11</td><td>ENTIRE AGREEMENT</td><td>other</td><td>tfidf</td><td class='num'>0.41</td></tr>
+</table></details>
+<h2>B_larkspur_copperfield_data.txt &mdash; HIGH (score 23)</h2>
+<p>Supplier: Copperfield Sample Analytics GmbH; Client: Larkspur Demo Logistics LLC</p>
+<table><tr><th>Effective date</th><th>Termination notice (days)</th><th>Renewal opt-out (days)</th><th>Payment (days)</th><th>Late interest (%/month)</th><th>Liability cap (months of fees)</th><th>Governing law</th><th>Confidentiality (years)</th></tr><tr><td>2027-04-01</td><td>10</td><td>120</td><td>15</td><td>2.0</td><td>-</td><td>Nevada</td><td>-</td></tr></table>
+<table><tr><th>Severity</th><th>Rule</th><th>Clause</th><th>Finding</th><th>Evidence</th></tr>
+<tr><td><span class='pill' style='background:#dc3c3d;color:#ffffff'>HIGH</span></td><td>R04</td><td>7</td><td><b>Unlimited liability</b><br><span class='muted'>Liability clause makes a party&#x27;s liability unlimited.</span></td><td class='muted'>...under this Agreement shall be unlimited.</td></tr>
+<tr><td><span class='pill' style='background:#dc3c3d;color:#ffffff'>HIGH</span></td><td>R11</td><td>8</td><td><b>IP vests in the vendor</b><br><span class='muted'>Deliverables or customer materials are assigned to / vest in the vendor.</span></td><td class='muted'>... course of the Services shall vest solely in the Supplier. The Client hereby assigns to the Supplier all ri...</td></tr>
+<tr><td><span class='pill' style='background:#dc3c3d;color:#ffffff'>HIGH</span></td><td>R13</td><td>6</td><td><b>Uncapped indemnity</b><br><span class='muted'>Indemnity is carved out of the liability cap.</span></td><td class='muted'>...gations under this clause are not subject to any limitation of liability.</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R01</td><td>5</td><td><b>Short termination notice</b><br><span class='muted'>Termination notice shorter than 30 days leaves little time to transition.</span></td><td class='muted'>termination_notice_days = 10</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R03</td><td>4</td><td><b>Long auto-renewal opt-out window</b><br><span class='muted'>Auto-renewal requires more than 60 days&#x27; notice to opt out.</span></td><td class='muted'>renewal_notice_days = 120</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R06</td><td>6</td><td><b>One-sided indemnity</b><br><span class='muted'>Only the customer/client gives an indemnity.</span></td><td class='muted'>The Client shall defend, indemnify and hold harmless the Supplier and its...</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R07</td><td>3</td><td><b>Short payment window</b><br><span class='muted'>Invoices payable in fewer than 30 days.</span></td><td class='muted'>payment_days = 15</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R08</td><td>3</td><td><b>High late-payment interest</b><br><span class='muted'>Late interest above 1.5% per month.</span></td><td class='muted'>late_interest_pct_month = 2.0</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R12</td><td>missing</td><td><b>No confidentiality clause</b><br><span class='muted'>Contract has no confidentiality clause.</span></td><td class='muted'>No &#x27;confidentiality&#x27; clause found in the contract.</td></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R02</td><td>5</td><td><b>No termination for convenience</b><br><span class='muted'>Termination clause has no right to terminate for convenience.</span></td><td class='muted'>The Supplier may terminate this Agreement at any time on ten (10) days&#x27; notice to the Client. The Client may terminate this Agreement only if the Supplier commi...</td></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R09</td><td>9</td><td><b>Non-preferred governing law</b><br><span class='muted'>Governing law is not on the preferred list.</span></td><td class='muted'>governing_law = Nevada</td></tr>
+</table>
+<details><summary>Clause map</summary><table><tr><th>#</th><th>Heading</th><th>Type</th><th>Method</th><th class='num'>Conf.</th></tr>
+<tr><td>1</td><td>INTERPRETATION</td><td>other</td><td>tfidf</td><td class='num'>0.20</td></tr>
+<tr><td>2</td><td>SERVICES</td><td>other</td><td>hybrid</td><td class='num'>0.84</td></tr>
+<tr><td>3</td><td>CHARGES AND INVOICING</td><td>payment_terms</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>4</td><td>DURATION AND AUTOMATIC EXTENSION</td><td>auto_renewal</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>5</td><td>TERMINATION</td><td>termination</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>6</td><td>INDEMNITY</td><td>indemnity</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>7</td><td>LIABILITY</td><td>liability_cap</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>8</td><td>OWNERSHIP OF WORK PRODUCT</td><td>ip</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>9</td><td>APPLICABLE LAW</td><td>governing_law</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>10</td><td>MISCELLANEOUS</td><td>other</td><td>tfidf</td><td class='num'>0.39</td></tr>
+</table></details>
+<h2>C_quillmere_harborlight_consulting.txt &mdash; LOW (score 1)</h2>
+<p>Consultant: Harborlight Fictional Consulting Ltd; Customer: Quillmere Imaginary Health Co.</p>
+<table><tr><th>Effective date</th><th>Termination notice (days)</th><th>Renewal opt-out (days)</th><th>Payment (days)</th><th>Late interest (%/month)</th><th>Liability cap (months of fees)</th><th>Governing law</th><th>Confidentiality (years)</th></tr><tr><td>2027-02-20</td><td>60</td><td>-</td><td>30</td><td>1.5</td><td>-</td><td>Singapore</td><td>2</td></tr></table>
+<table><tr><th>Severity</th><th>Rule</th><th>Clause</th><th>Finding</th><th>Evidence</th></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R10</td><td>4</td><td><b>Short confidentiality survival</b><br><span class='muted'>Confidentiality survives fewer than 3 years.</span></td><td class='muted'>confidentiality_survival_years = 2</td></tr>
+</table>
+<details><summary>Clause map</summary><table><tr><th>#</th><th>Heading</th><th>Type</th><th>Method</th><th class='num'>Conf.</th></tr>
+<tr><td>1</td><td>SCOPE OF WORK</td><td>other</td><td>hybrid</td><td class='num'>0.86</td></tr>
+<tr><td>2</td><td>PAYMENT TERMS</td><td>payment_terms</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>3</td><td>TERM AND TERMINATION</td><td>termination</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>4</td><td>CONFIDENTIAL INFORMATION</td><td>confidentiality</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>5</td><td>INTELLECTUAL PROPERTY RIGHTS</td><td>ip</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>6</td><td>INDEMNITIES</td><td>indemnity</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>7</td><td>LIMITATION OF LIABILITY</td><td>liability_cap</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>8</td><td>GOVERNING LAW AND JURISDICTION</td><td>governing_law</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>9</td><td>DATA PROTECTION</td><td>other</td><td>tfidf</td><td class='num'>0.18</td></tr>
+<tr><td>10</td><td>FORCE MAJEURE</td><td>other</td><td>tfidf</td><td class='num'>0.32</td></tr>
+</table></details>
+<h2>D_fernhollow_tidewater_hosting.txt &mdash; LOW (score 1)</h2>
+<p>Provider: Tidewater Mock Hosting Inc.; Customer: Fernhollow Example Retail Ltd</p>
+<table><tr><th>Effective date</th><th>Termination notice (days)</th><th>Renewal opt-out (days)</th><th>Payment (days)</th><th>Late interest (%/month)</th><th>Liability cap (months of fees)</th><th>Governing law</th><th>Confidentiality (years)</th></tr><tr><td>2027-05-03</td><td>30</td><td>60</td><td>30</td><td>1.25</td><td>12</td><td>New York</td><td>3</td></tr></table>
+<table><tr><th>Severity</th><th>Rule</th><th>Clause</th><th>Finding</th><th>Evidence</th></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R02</td><td>4</td><td><b>No termination for convenience</b><br><span class='muted'>Termination clause has no right to terminate for convenience.</span></td><td class='muted'>Either party may terminate this Agreement if the other party materially breaches it and fails to cure the breach within thirty (30) days after written notice.</td></tr>
+</table>
+<details><summary>Clause map</summary><table><tr><th>#</th><th>Heading</th><th>Type</th><th>Method</th><th class='num'>Conf.</th></tr>
+<tr><td>1</td><td>DEFINITIONS</td><td>other</td><td>hybrid</td><td class='num'>0.81</td></tr>
+<tr><td>2</td><td>SUBSCRIPTION TERM</td><td>auto_renewal</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>3</td><td>FEES</td><td>payment_terms</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>4</td><td>TERMINATION FOR CAUSE</td><td>termination</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>5</td><td>CONFIDENTIALITY</td><td>confidentiality</td><td>rules</td><td class='num'>0.83</td></tr>
+<tr><td>6</td><td>PROPRIETARY RIGHTS</td><td>ip</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>7</td><td>LIMITATION OF LIABILITY</td><td>liability_cap</td><td>rules</td><td class='num'>0.71</td></tr>
+<tr><td>8</td><td>INDEMNIFICATION</td><td>indemnity</td><td>rules</td><td class='num'>0.71</td></tr>
+<tr><td>9</td><td>GOVERNING LAW</td><td>governing_law</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>10</td><td>ASSIGNMENT</td><td>other</td><td>tfidf</td><td class='num'>0.29</td></tr>
+</table></details>
+<h2>E_marigold_kestrel_marketing.pdf &mdash; HIGH (score 16)</h2>
+<p>Agency: Kestrel Invented Marketing Agency Pty Ltd; Client: Marigold Sample Foods Pty Ltd</p>
+<table><tr><th>Effective date</th><th>Termination notice (days)</th><th>Renewal opt-out (days)</th><th>Payment (days)</th><th>Late interest (%/month)</th><th>Liability cap (months of fees)</th><th>Governing law</th><th>Confidentiality (years)</th></tr><tr><td>2027-06-10</td><td>14</td><td>90</td><td>7</td><td>3.0</td><td>-</td><td>New South Wales</td><td>1</td></tr></table>
+<table><tr><th>Severity</th><th>Rule</th><th>Clause</th><th>Finding</th><th>Evidence</th></tr>
+<tr><td><span class='pill' style='background:#dc3c3d;color:#ffffff'>HIGH</span></td><td>R05</td><td>missing</td><td><b>No limitation of liability clause</b><br><span class='muted'>Contract has no liability cap clause.</span></td><td class='muted'>No &#x27;liability_cap&#x27; clause found in the contract.</td></tr>
+<tr><td><span class='pill' style='background:#dc3c3d;color:#ffffff'>HIGH</span></td><td>R11</td><td>6</td><td><b>IP vests in the vendor</b><br><span class='muted'>Deliverables or customer materials are assigned to / vest in the vendor.</span></td><td class='muted'>...pted for the campaigns, shall vest in the Agency, and the Agency may reuse them for other clients.</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R01</td><td>4</td><td><b>Short termination notice</b><br><span class='muted'>Termination notice shorter than 30 days leaves little time to transition.</span></td><td class='muted'>termination_notice_days = 14</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R03</td><td>3</td><td><b>Long auto-renewal opt-out window</b><br><span class='muted'>Auto-renewal requires more than 60 days&#x27; notice to opt out.</span></td><td class='muted'>renewal_notice_days = 90</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R07</td><td>2</td><td><b>Short payment window</b><br><span class='muted'>Invoices payable in fewer than 30 days.</span></td><td class='muted'>payment_days = 7</td></tr>
+<tr><td><span class='pill' style='background:#f18a59;color:#ffffff'>MEDIUM</span></td><td>R08</td><td>2</td><td><b>High late-payment interest</b><br><span class='muted'>Late interest above 1.5% per month.</span></td><td class='muted'>late_interest_pct_month = 3.0</td></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R09</td><td>8</td><td><b>Non-preferred governing law</b><br><span class='muted'>Governing law is not on the preferred list.</span></td><td class='muted'>governing_law = New South Wales</td></tr>
+<tr><td><span class='pill' style='background:#fbb315;color:#0b0b0b'>LOW</span></td><td>R10</td><td>5</td><td><b>Short confidentiality survival</b><br><span class='muted'>Confidentiality survives fewer than 3 years.</span></td><td class='muted'>confidentiality_survival_years = 1</td></tr>
+</table>
+<details><summary>Clause map</summary><table><tr><th>#</th><th>Heading</th><th>Type</th><th>Method</th><th class='num'>Conf.</th></tr>
+<tr><td>1</td><td>BACKGROUND</td><td>ip</td><td>tfidf</td><td class='num'>0.23</td></tr>
+<tr><td>2</td><td>FEES AND EXPENSES</td><td>payment_terms</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>3</td><td>TERM</td><td>auto_renewal</td><td>rules</td><td class='num'>0.80</td></tr>
+<tr><td>4</td><td>TERMINATION</td><td>termination</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>5</td><td>CONFIDENTIALITY</td><td>confidentiality</td><td>rules</td><td class='num'>0.83</td></tr>
+<tr><td>6</td><td>INTELLECTUAL PROPERTY</td><td>ip</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>7</td><td>INDEMNITY</td><td>indemnity</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>8</td><td>GOVERNING LAW</td><td>governing_law</td><td>rules</td><td class='num'>1.00</td></tr>
+<tr><td>9</td><td>GENERAL</td><td>other</td><td>tfidf</td><td class='num'>0.36</td></tr>
+</table></details>
+</body></html>

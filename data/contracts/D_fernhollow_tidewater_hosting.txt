@@ -1,0 +1,33 @@
+HOSTING SERVICES AGREEMENT
+
+This Hosting Services Agreement is made on 3 May 2027 between Tidewater Mock Hosting Inc. (the "Provider") and Fernhollow Example Retail Ltd (the "Customer"), both fictional entities used for testing.
+
+1. DEFINITIONS
+"Platform" means the Provider's managed hosting environment. "Customer Content" means websites, files and data hosted by the Customer on the Platform.
+
+2. SUBSCRIPTION TERM
+The initial subscription term is thirty-six (36) months. Thereafter this Agreement renews automatically for successive one (1) year terms unless either party provides written notice of non-renewal at least sixty (60) days prior to the end of the current term.
+
+3. FEES
+The Customer shall pay a fee of USD 6,250 per month, payable within thirty (30) days of the invoice date. Late payments carry interest at 1.25% per month.
+
+4. TERMINATION FOR CAUSE
+Either party may terminate this Agreement if the other party materially breaches it and fails to cure the breach within thirty (30) days after written notice.
+
+5. CONFIDENTIALITY
+Each party shall protect the Confidential Information of the other with reasonable care. Obligations regarding trade secrets continue for as long as they remain trade secrets; all other obligations continue for three (3) years after termination.
+
+6. PROPRIETARY RIGHTS
+The Provider owns the Platform and all improvements to it. The Customer owns all Customer Content and grants the Provider only the rights needed to host it.
+
+7. LIMITATION OF LIABILITY
+EXCEPT FOR A PARTY'S INDEMNIFICATION OBLIGATIONS, IN NO EVENT SHALL EITHER PARTY'S AGGREGATE LIABILITY EXCEED THE AMOUNTS PAID BY THE CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+8. INDEMNIFICATION
+The Provider shall defend the Customer against any third-party claim alleging that the Platform infringes intellectual property rights. The Customer shall indemnify the Provider against claims arising from unlawful Customer Content.
+
+9. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of New York, without regard to its conflict of laws rules.
+
+10. ASSIGNMENT
+Neither party may assign this Agreement without the prior written consent of the other party, except to a successor in a merger.
